@@ -836,20 +836,10 @@
     {
       "name": "Panelbar",
       "variables": {
-        "kendo-panelbar-header-bg": {
-          "name": "Panelbar header bg",
-          "type": "color",
-          "value": "#282828"
-        },
         "kendo-panelbar-header-text": {
           "name": "Panelbar header text color",
           "type": "color",
-          "value": "#bdbdbd"
-        },
-        "kendo-panelbar-border": {
-          "name": "Panelbar border color",
-          "type": "color",
-          "value": "#404040"
+          "value": "hsl(0 0% 88%)"
         },
         "kendo-panelbar-border-width": {
           "name": "Panelbar border width",
@@ -860,6 +850,11 @@
           "name": "Panelbar border width",
           "type": "string",
           "value": "none"
+        },
+        "kendo-panelbar-header-padding-x": {
+          "name": "Panelbar header horizontal padding",
+          "type": "number",
+          "value": "10px"
         }
       }
     },
