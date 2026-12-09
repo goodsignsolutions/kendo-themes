@@ -240,11 +240,6 @@
           "type": "color",
           "value": "#292929"
         },
-        "kendo-panelbar-border": {
-          "name": "Panelbar border color",
-          "type": "color",
-          "value": "#BDBDBD"
-        },
         "kendo-panelbar-border-width": {
           "name": "Panelbar border width",
           "type": "number",
